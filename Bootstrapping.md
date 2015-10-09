@@ -12,5 +12,7 @@ Welcome to the aangularjs-tut wiki!
 
     3. Angular will then "compile" the DOM starting at the ngApp root element, processing any directives and bindings found along the way.
 
+Once an application is bootstrapped, it will then wait for incoming browser events (such as mouse click, key press or incoming HTTP response) that might change the model. 
 
+![](https://docs.angularjs.org/img/tutorial/tutorial_00.png)
 
