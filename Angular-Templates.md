@@ -12,3 +12,29 @@
 
 * We have specified an Angular Module to load using ng-app="phonecatApp", where phonecatApp is the name of our module. This module will contain the PhoneListCtrl.
 
+![](https://docs.angularjs.org/img/tutorial/tutorial_02.png)
+
+
+## Model and Controller
+
+* The data model (a simple array of phones in object literal notation) is now instantiated within the PhoneListCtrl controller. The controller is simply a constructor function that takes a $scope parameter
+
+* The controller plays a crucial role. By providing context for our data model, the controller allows us to establish data-binding between the model and the view.
+
+* Presentation, data and logic components are connected as follows :  
+
+     The ngController directive, located on the <body> tag, references the name of our controller, PhoneListCtrl (located in the JavaScript file controllers.js).
+
+     The PhoneListCtrl controller attaches the phone data to the $scope that was injected into our controller function. This scope is a prototypical descendant of the root scope that was created when the application was defined. This controller scope is available to all bindings located within the <body ng-controller="PhoneListCtrl"> tag.
+
+## Scope
+
+* A scope can be seen as the glue which allows the template, model and controller to work together.
+
+* Angular uses scopes, along with the information contained in the template, data model, and controller, to keep models and views separate, but in sync.
+
+* Any changes made to the model are reflected in the view; any changes that occur in the view are reflected in the model.
+
+
+
+     
