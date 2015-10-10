@@ -35,6 +35,11 @@
 
 * Any changes made to the model are reflected in the view; any changes that occur in the view are reflected in the model.
 
+## Test
+
+* The "Angular way" of separating controller from the view, makes it easy to test code as it is being developed.
+
+
 
 
      
